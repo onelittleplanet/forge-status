@@ -1,17 +1,17 @@
 {
-  "checked": 1795970233,
+  "checked": 1795970517,
   "services": [
     {
       "id": "signin",
       "name": "Sign-in",
-      "up": false,
-      "since": 1795968622
+      "up": true,
+      "since": 1795970510
     },
     {
       "id": "relay",
       "name": "Remote access",
-      "up": false,
-      "since": 1795968950
+      "up": true,
+      "since": 1795970517
     },
     {
       "id": "web",
