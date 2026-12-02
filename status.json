@@ -1,11 +1,11 @@
 {
-  "checked": 1796212788,
+  "checked": 1796213116,
   "services": [
     {
       "id": "signin",
       "name": "Sign-in",
-      "up": true,
-      "since": 1795970510
+      "up": false,
+      "since": 1796213054
     },
     {
       "id": "relay",
@@ -16,8 +16,8 @@
     {
       "id": "web",
       "name": "Web app",
-      "up": true,
-      "since": 1795729740
+      "up": false,
+      "since": 1796213100
     }
   ]
 }
